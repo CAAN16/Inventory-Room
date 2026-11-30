@@ -1,29 +1,10 @@
-Inventory app
-==================================
+# Cómo leer y actualizar datos con Room (pruebas pasos 5 y 8)
 
-Solution code for Android Basics with Compose.
+Programación Móvil I · ITSUR · Agosto–Diciembre 2026
+Alumno: Carlos Alexis Abrego Nuñez (S23120255)
+Docente: Gustavo Iván Vega Olvera
 
-Introduction
-------------
+Codelab https://developer.android.com/codelabs/basic-android-kotlin-compose-update-data-room
 
-This app is an Inventory tracking app. Demos how to add, update, sell, and delete items from the local database.
-This app demonstrated the use of Android Jetpack component [Room](https://developer.android.com/training/data-storage/room) database.
-The app also leverages [ViewModel](https://developer.android.com/topic/libraries/architecture/viewmodel),
-[Flow](https://developer.android.com/kotlin/flow),
-and [Navigation](https://developer.android.com/topic/libraries/architecture/navigation/).
-
-Pre-requisites
---------------
-
-You need to know:
-- How to create and use composables.
-- How to navigate between composables, and pass data between them.
-- How to use architecture components including ViewModel, Flow, StateFlow and StateUi.
-- How to use coroutines for long-running tasks.
-- SQLite database and the SQLite query language
-
-
-Getting Started
----------------
-
-1. Download and run the app.
+Abrir la carpeta con Android Studio y ejecutar la configuración `app` en un emulador o dispositivo.
+El historial de commits documenta cada paso de la práctica.
